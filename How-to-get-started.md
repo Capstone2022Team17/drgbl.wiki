@@ -8,6 +8,8 @@
    - This is so you can run the updated version of `xilinx_alveo_u280.py`, which has the updated code.
    - This will eventually change once we have a fully working project that can test the HBM Memory, and we will be adding our code to the main LiteX boards repository.
 
+TODO: - add anything else for the setup.
+
 # Running Project on the Board
 
 TODO
