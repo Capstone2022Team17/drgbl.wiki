@@ -6,7 +6,7 @@
 - https://github.com/m-labs/migen/blob/master/migen/genlib/resetsync.py
 
 `from litex.gen import LiteXModule`
- - allows for the use of Litex sintax to convert to migen
+ - allows for the use of Litex syntax to convert to migen
 
 `from litex_boards.platforms import xilinx_alveo_u280`
  - uploads the alveo u280 board specs
@@ -40,7 +40,7 @@
 `from litex.soc.cores.ram.xilinx_usp_hbm2 import USPHBM2`
 
 - https://github.com/enjoy-digital/litex/blob/master/litex/soc/cores/ram/xilinx_usp_hbm2.py
-  - This could be a problem because when it gets created it doesn't specify that it needs to be AXI3
+  - This could be a problem because when it gets created, it doesn't specify that it needs to be AXI3
 
 `from litex.soc.cores.led import LedChaser`
 
@@ -59,7 +59,7 @@
 `from litepcie.phy.usppciephy import USPPCIEPHY`
 
 - https://github.com/enjoy-digital/litepcie/blob/master/litepcie/phy/usppciephy.py
-  - Add PCIe conectivity
+  - Add PCIe connectivity
 
 `from litepcie.software import generate_litepcie_software`
 
@@ -78,7 +78,7 @@
 `from litescope import LiteScopeAnalyzer`
 - https://github.com/enjoy-digital/litescope/tree/master/litescope
 
-## imports in main function
+## Imports in main function
 `from litex.build.parser.py import LiteXArgumentParser`
  - https://github.com/enjoy-digital/litex/blob/master/litex/build/parser.py
   - creates a parser to turn LiteX code into something that can be turned into a Verilog file
@@ -99,15 +99,15 @@
 - Enables the Analyzer (for basic IO)
 - Enables the LED Chaser
 #### parses the argument 
-Now we have and `args` that has all the info for calling the other 2 classes
+Now we have an `args` that has all the info for calling the other 2 classes
 #### checks if we are using the HBM
-If we are we change the system clock to 250e6
+If we are, we change the system clock to 250e6
 #### Creates the `soc`
 Calls `BaseSOC(...,...,...,...)`
 
 Uses the `args` for the inputs of BaseSoc
 
-In BaseSoc it starts instanciating the physical hardware.
+In BaseSoc it starts instantiating the physical hardware.
 
 The first thing it does is set some variables
  - `sys_clk_freq` sets to 150e6 (default is 150e6)
@@ -123,38 +123,38 @@ Then it sets the platform to the Alveo u280 platform (prenamed wires to connect 
 
 Uses the function `ClockDomain()` to set some values
  - `ClockDomain()` creates new clocks
- - `self.cd_sys` creates system clock
+ - `self.cd_sys` creates a system clock
  - `self.cd_hbm_ref` creates HBM reference clock
  - `self.cd_apb` creates clock for apb (what is this?) - apb is the Advance Peripheral Bus protocol, which uses its own clock
 
-Then it moves onto setting some things for the HBM
+Then it moves on to setting some things for the HBM
 
 - `self.pill = pll = USMMCM(speedgrade=-2)`
 - PLL - phase-locked loop
 - MMCM - mixed-mode clock manager
 - PLL - used to sync clock signals or generate new ones
  - TODO What does this do?
-- it registers clock in (and does some other stuff I dont know)
+- it registers clock in (and does some other stuff I don't know)
 - it creates clock out with the system frequency
-- it creates the HBM refrence clock and sets the frequency to 100e6
-- it creates the APB clock and sets frequency to 100e6
+- it creates the HBM reference clock and sets the frequency to 100e6
+- it creates the APB clock and sets the frequency to 100e6
 - adds platform constraints for the System clock and the APB clock
 
 Finishes creating the CRG
 
 ### Going back to `BaseSoC`
 
-Initalizes the SoCCore
+Initializes the SoCCore
  - https://github.com/enjoy-digital/litex/blob/master/litex/soc/integration/soc_core.py
  - given the arguments `platform, sys_clk_freq, ident="LiteX SoC on Alveo U280 (ES1)", **kwargs)`
- - Initalizes
-  - Bus paramaters ("wishbone")
+ - Initializes
+  - Bus parameters ("wishbone")
   - CPU parameters ("Vexriscv")
   - CFU parameters
   - ROM parameters
   - SRAM parameters
   - MAIN_RAM parameters
-  - CSR parametsers
+  - CSR parameters
   - Interrupt parameters
   - Identifier parameters
   - UART parameters
@@ -171,16 +171,16 @@ Gets the HBM .xci file to add
 adds AXI ports to the HBM
 - Creates HBM axi port
 - Creates Axi Lite port
-- Convirts the HBM axi port and converts it to axi lite 
-- adds the convirted axi port as a submodule
-- adds a slave to the bus that connects to the convierted axi port
+- Converts the HBM axi port and converts it to axi lite 
+- adds the converted axi port as a submodule
+- adds a slave to the bus that connects to the converted axi port
 
-Adds PCIe port the the project (pcie_x4)
+Adds PCIe port the project (pcie_x4)
 
 Adds LED chaser
 
 ### Going back to `main()`
 
-Creates new buildier using the SOC
+Creates new builder using the SOC
 
 Creates the driver for the PCIe connection
