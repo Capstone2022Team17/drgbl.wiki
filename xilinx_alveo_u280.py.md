@@ -1,4 +1,4 @@
-## Imports in the `xilinx_alveo_u280.py` 
+# Imports in the `xilinx_alveo_u280.py` 
 `from migen import *`
 
 `from migen.genlib.resetsync import AsyncResetSynchronizer`
@@ -78,16 +78,16 @@
 `from litescope import LiteScopeAnalyzer`
 - https://github.com/enjoy-digital/litescope/tree/master/litescope
 
-## Imports in main function
+# Imports in main function
 `from litex.build.parser.py import LiteXArgumentParser`
  - https://github.com/enjoy-digital/litex/blob/master/litex/build/parser.py
   - creates a parser to turn LiteX code into something that can be turned into a Verilog file
 
-## How the `xilinx_alveo_u280.py` runs
+# How the `xilinx_alveo_u280.py` runs
 
-### In `def main()`
+## In `def main()`
 
-#### Makes LiteXArgumentParser
+### Makes LiteXArgumentParser
 - LiteX argument parser creates an object that can hold all the information that is needed to create the HDL
  - It also holds an array of arguments that are used to set defaults of wires and clocks and other things 
 - Adds Alveo u280 platform
@@ -98,11 +98,11 @@
 - Enables HBM2 use
 - Enables the Analyzer (for basic IO)
 - Enables the LED Chaser
-#### parses the argument 
+### parses the argument 
 Now we have an `args` that has all the info for calling the other 2 classes
-#### checks if we are using the HBM
+### checks if we are using the HBM
 If we are, we change the system clock to 250e6
-#### Creates the `soc`
+### Creates the `soc`
 Calls `BaseSOC(...,...,...,...)`
 
 Uses the `args` for the inputs of BaseSoc
@@ -119,7 +119,7 @@ The first thing it does is set some variables
 
 Then it sets the platform to the Alveo u280 platform (prenamed wires to connect to the board)
 
-### Creates the `_CRG`
+## Creates the `_CRG`
 
 Uses the function `ClockDomain()` to set some values
  - `ClockDomain()` creates new clocks
@@ -142,7 +142,7 @@ Then it moves on to setting some things for the HBM
 
 Finishes creating the CRG
 
-### Going back to `BaseSoC`
+## Going back to `BaseSoC`
 
 Initializes the SoCCore
  - https://github.com/enjoy-digital/litex/blob/master/litex/soc/integration/soc_core.py
@@ -179,7 +179,7 @@ Adds PCIe port the project (pcie_x4)
 
 Adds LED chaser
 
-### Going back to `main()`
+## Going back to `main()`
 
 Creates new builder using the SOC
 
