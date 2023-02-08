@@ -1,4 +1,4 @@
-# Simulation Litscope needing 2 ports problem
+# Simulation Litscope needing 2 ports
 
 One problem we had was trying to figure out how to simulate our designs with the Alveo board. We had a single serial connection, and Litex did not clearly explain how to run the bios while using Litex's simulation tool. Eventually, in the logs of the IRC chat, we found the following written by Florent.
 
