@@ -20,7 +20,7 @@ In this way, we were able to run a simulation of all our bus, hbm, fsm, and lite
 
 ## Simulate in Questa
 
-This is one of the 3 ways Xilinx has provided to simulate the HBM2.
+This is one of the 3 ways Xilinx has provided to simulate the HBM2. We used `Vivado 2021.2` and `Questa 2020.4` to simulate the HBM memory. We set up a simple vivado project that used Questa as it's simulation tool. You can find out to set Questa as the default simulation tool in a vivado project [Here](https://docs.xilinx.com/r/2021.2-English/ug997-vivado-power-analysis-optimization-tutorial/Step-1-Configuring-and-Running-Timing-Simulation-in-Questa-Advanced-Simulator).
 
 
 
