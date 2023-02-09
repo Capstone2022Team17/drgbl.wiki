@@ -15,3 +15,12 @@ After running these commands (litex_term command has to be run in a different te
 https://github.com/enjoy-digital/litex/wiki/Use-LiteScope-To-Debug-A-SoC
   
 In this way, we were able to run a simulation of all our bus, hbm, fsm, and litedram signals.
+
+# Simulate HBM
+
+## Simulate in Questa
+
+This is one of the 3 ways Xilinx has provided to simulate the HBM2.
+
+
+
