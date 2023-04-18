@@ -7,7 +7,7 @@ Welcome to the drgbl wiki!
 Check out the [How to get started](https://github.com/Capstone2022Team17/drgbl/wiki/How-to-get-started) page so you can run our project for yourself!
 
 ## Documentation / Background Info
-Our Project **Documentation** and **Background** information can be found [Here!](/docs)
+Our Project **Documentation** and **Background** information can be found [Here!](https://github.com/Capstone2022Team17/drgbl/blob/main/docs)
 
 ## Contact us
 If you have any questions, please reach out at capstone2022.team17@gmail.com.
