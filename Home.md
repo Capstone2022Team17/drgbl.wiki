@@ -43,6 +43,6 @@ As part of this, we have forked 3 different repositories for this project.
 
 ## What we are working on
 
-We now have working Bandwidth generators and are working on BIOS implementations of their controll. We are also working on data colection and data analysis.
+Updating all documentation and adding all information to GitHub.
 
-To see a more detailed and individualized tasks check out our project [Here](https://github.com/users/Capstone2022Team17/projects/1).
+To see more detailed and individualized tasks check out our project [Here](https://github.com/users/Capstone2022Team17/projects/1).
