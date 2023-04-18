@@ -1,6 +1,11 @@
 Home Page
 * [Home](https://github.com/Capstone2022Team17/drgbl/wiki)
 
+Background
+* [Project Background]()
+* [Alveo u280]()
+* [Original Litex Project]()
+
 Getting Started
 * [Installing our Project](https://github.com/Capstone2022Team17/drgbl/wiki/Geting-Started)
 * [Installing LiteX](https://github.com/enjoy-digital/litex)
