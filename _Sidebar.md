@@ -1,2 +1,9 @@
+Home Page
+* [Home](https://github.com/Capstone2022Team17/drgbl/wiki)
+
+Getting Started
+* [Installing our Project](https://github.com/Capstone2022Team17/drgbl/wiki/Geting-Started)
+* [Installing LiteX](https://github.com/enjoy-digital/litex)
+
 GUI
 * [GUI Tutorial](https://github.com/Capstone2022Team17/drgbl/wiki/GUI-Tutorial)
