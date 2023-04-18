@@ -2,7 +2,7 @@
 
 # Geting Started
 
-Check out the [How to get started](https://github.com/Capstone2022Team17/drgbl/wiki/How-to-get-started) page so you can run our project for yourself!
+Check out the [How to get started](https://github.com/Capstone2022Team17/drgbl/wiki/Geting-Started) page so you can run our project for yourself!
 
 ## Documentation / Background Info
 Our Project **Documentation** and **Background** information can be found [Here!](https://github.com/Capstone2022Team17/drgbl/blob/main/docs)
