@@ -2,9 +2,9 @@
 * [Home](https://github.com/Capstone2022Team17/drgbl/wiki)
 
 # Background
-* [Project Background]()
-* [Alveo u280]()
-* [Original Litex Project]()
+* [Project Background](https://github.com/Capstone2022Team17/drgbl/wiki/Background)
+* [Alveo u280](https://github.com/Capstone2022Team17/drgbl/wiki/Alveo-u280)
+* [Original Litex Project](https://github.com/Capstone2022Team17/drgbl/wiki/Original-LiteX-Project)
 
 # Getting Started
 * [Installing our Project](https://github.com/Capstone2022Team17/drgbl/wiki/Geting-Started)
@@ -12,7 +12,7 @@
   * Go to the Quick Start Guide.
 
 # Our Project
-* [Bandwidth Generator]()
+* [Bandwidth Generator](https://github.com/Capstone2022Team17/drgbl/wiki/Bandwidth-Generator)
 
 # GUI
 * [GUI Tutorial](https://github.com/Capstone2022Team17/drgbl/wiki/GUI-Tutorial)
