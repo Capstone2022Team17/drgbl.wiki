@@ -16,7 +16,7 @@ https://github.com/enjoy-digital/litex/wiki/Use-LiteScope-To-Debug-A-SoC
   
 In this way, we were able to run a simulation of all our bus, hbm, fsm, and litedram signals.
 
-# Simulate HBM
+# How do you simulate the HBM?
 
 ## Simulate in Questa
 
