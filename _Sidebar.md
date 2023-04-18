@@ -7,7 +7,7 @@
 * [Original Litex Project](https://github.com/Capstone2022Team17/drgbl/wiki/Original-LiteX-Project)
 
 # Getting Started
-* [Installing our Project](https://github.com/Capstone2022Team17/drgbl/wiki/Geting-Started)
+* [Getting Started](https://github.com/Capstone2022Team17/drgbl/wiki/Geting-Started)
 * [Installing LiteX](https://github.com/enjoy-digital/litex)
   * Go to the Quick Start Guide.
 
