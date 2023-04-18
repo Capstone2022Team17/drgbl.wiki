@@ -11,6 +11,9 @@
 * [Installing LiteX](https://github.com/enjoy-digital/litex)
   * Go to the Quick Start Guide.
 
+# Our Project
+* [Bandwidth Generator]()
+
 # GUI
 * [GUI Tutorial](https://github.com/Capstone2022Team17/drgbl/wiki/GUI-Tutorial)
 
