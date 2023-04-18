@@ -1,5 +1,7 @@
 # Setup Project
 
+FIXME!
+
 1. Install Vivado
    - We have used 2019.2, 2021.2, and 2022.2, and they all compile the project fine.
 2. You are going to want to install LiteX on your computer.
