@@ -9,3 +9,16 @@ FIXME!
 3. You will need to download our forked versions of the [LiteX board Repository](https://github.com/Capstone2022Team17/litex-boards). 
    - This is so you can run the updated version of `xilinx_alveo_u280.py`, which has the updated code.
    - This will eventually change once we have a fully working project that can test the HBM Memory, and we will be adding our code to the main LiteX boards repository.
+   - Follow these steps:
+     - After installing Litex with the litex_setup.py script, then from the directory litex was installed in, run the following to add our repositories:
+```
+cd litex
+git remote add drgbl git@github.com:Capstone2022Team17/litex.git
+git pull drgbl main
+cd ../litex-boards
+git remote add drgbl git@github.com:Capstone2022Team17/litex-boards.git
+git pull drgbl main
+```
+
+
+
