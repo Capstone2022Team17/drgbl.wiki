@@ -1,5 +1,9 @@
 ![DRGBL Wiki Logo](https://github.com/Capstone2022Team17/drgbl/blob/main/docs/Photos/DRGBL_Wiki_Logo.jpg)
 
+# Video about project
+
+[![HBM GUI Tutorial](https://img.youtube.com/vi/x_bVxbWX6Fo/0.jpg)](https://www.youtube.com/watch?v=x_bVxbWX6Fo)
+
 # Geting Started
 
 Check out the [How to get started](https://github.com/Capstone2022Team17/drgbl/wiki/Geting-Started) page so you can run our project for yourself!
