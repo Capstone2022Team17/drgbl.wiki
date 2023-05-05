@@ -39,7 +39,7 @@ python3 litex/litex/tools/hbm_script.py gui
 
 Optionally, to run this project without the gui, start the litex terminal with the following command:
 ```
-litex_term /dev/ttyUSBX
+litex_term crossover
 ```
 Then the program will run with our hbm bandwidth commands in the bios.
 
