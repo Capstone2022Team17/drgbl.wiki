@@ -19,6 +19,29 @@ cd ../litex-boards
 git remote add drgbl git@github.com:Capstone2022Team17/litex-boards.git
 git pull drgbl main
 ```
+4. Before generating the bitstream, source Vivado:
+```
+source /tools/Xilinx/Vivado/2022.2/settings64.sh
+```
+5. Run the following command to build (and load) the bitstream:
+```
+python litex-boards/litex_boards/targets/xilinx_alveo_u280.py --csr-csv csr.csv --with-analyzer --uart-name crossover+uartbone 
+```
+6. Once the bitstream is loaded, run the following command to start a server through the UART port:
+```
+litex_server --uart --uart-port /dev/ttyUSBX 
+```
+(where X is the ttyUSB port number)
+7. Once the server is running, open a new terminal and navigate to the main directory where Litex was installed. To run with the gui, run the following command:
+```
+python3 litex/litex/tools/hbm_script.py gui
+```
+
+Optionally, to run this project without the gui, start the litex terminal with the following command:
+```
+litex_term /dev/ttyUSBX
+```
+Then the program will run with our hbm bandwidth commands in the bios.
 
 
 
