@@ -25,7 +25,7 @@ source /tools/Xilinx/Vivado/2022.2/settings64.sh
 ```
 5. Run the following command to build (and load) the bitstream:
 ```
-python litex-boards/litex_boards/targets/xilinx_alveo_u280.py --csr-csv csr.csv --with-analyzer --uart-name crossover+uartbone 
+python3 litex-boards/litex_boards/targets/xilinx_alveo_u280.py --csr-csv csr.csv --with-analyzer --uart-name crossover+uartbone 
 ```
 6. Once the bitstream is loaded, run the following command to start a server through the UART port:
 ```
